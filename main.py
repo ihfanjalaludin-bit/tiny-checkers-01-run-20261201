@@ -126,7 +126,7 @@ def C(pos,legal):
   N[0]=0
   try:
    v=-10**9;a=-10**9;c=None
-   for h,_,(g,i,j,cc) in z:
+   for h,_,(g,i,j,cc) in sorted(z,key=lambda x:0 if x[0]==u else 1):
     s=-T(g,i,j,cc,w^1,d-1,-10**9,-a,1)
     if s>v:v,c=s,h
     if s>a:a=s
